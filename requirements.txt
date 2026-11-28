@@ -1,0 +1,5 @@
+pyreason==3.8.0
+pandas
+networkx
+google-genai
+python-dotenv

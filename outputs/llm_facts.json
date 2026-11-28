@@ -1,0 +1,37 @@
+[
+    {
+        "fact_text": "wasBornIn(Otto_Jespersen,Randers)",
+        "name": "gemini_R1_bornInRegion_4",
+        "start_time": 0,
+        "end_time": 0,
+        "static": false
+    },
+    {
+        "fact_text": "wasBornIn(Emmelie_de_Forest,Randers)",
+        "name": "gemini_R1_bornInRegion_5",
+        "start_time": 0,
+        "end_time": 0,
+        "static": false
+    },
+    {
+        "fact_text": "graduatedFrom(Bob_Martinez,University_of_Tampa)",
+        "name": "gemini_R2_educationAssociatedWithRegion_6",
+        "start_time": 0,
+        "end_time": 0,
+        "static": false
+    },
+    {
+        "fact_text": "graduatedFrom(Chyna,University_of_Tampa)",
+        "name": "gemini_R2_educationAssociatedWithRegion_7",
+        "start_time": 0,
+        "end_time": 0,
+        "static": false
+    },
+    {
+        "fact_text": "graduatedFrom(Dick_Greco,University_of_Tampa)",
+        "name": "gemini_R2_educationAssociatedWithRegion_8",
+        "start_time": 0,
+        "end_time": 0,
+        "static": false
+    }
+]

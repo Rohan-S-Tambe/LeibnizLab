@@ -1,0 +1,52 @@
+[
+    {
+        "subject": "Otto_Jespersen",
+        "relation": "wasBornIn",
+        "object": "Randers",
+        "source_url": "https://en.wikipedia.org/wiki/Otto_Jespersen",
+        "rule_id": "R1_bornInRegion",
+        "origin": "Gemini API",
+        "verification_status": "grounded_in_kg",
+        "fact_name": "gemini_R1_bornInRegion_4"
+    },
+    {
+        "subject": "Emmelie_de_Forest",
+        "relation": "wasBornIn",
+        "object": "Randers",
+        "source_url": "https://en.wikipedia.org/wiki/Emmelie_de_Forest",
+        "rule_id": "R1_bornInRegion",
+        "origin": "Gemini API",
+        "verification_status": "grounded_in_kg",
+        "fact_name": "gemini_R1_bornInRegion_5"
+    },
+    {
+        "subject": "Bob_Martinez",
+        "relation": "graduatedFrom",
+        "object": "University_of_Tampa",
+        "source_url": "https://en.wikipedia.org/wiki/Bob_Martinez",
+        "rule_id": "R2_educationAssociatedWithRegion",
+        "origin": "Gemini API",
+        "verification_status": "grounded_in_kg",
+        "fact_name": "gemini_R2_educationAssociatedWithRegion_6"
+    },
+    {
+        "subject": "Chyna",
+        "relation": "graduatedFrom",
+        "object": "University_of_Tampa",
+        "source_url": "https://en.wikipedia.org/wiki/Chyna",
+        "rule_id": "R2_educationAssociatedWithRegion",
+        "origin": "Gemini API",
+        "verification_status": "grounded_in_kg",
+        "fact_name": "gemini_R2_educationAssociatedWithRegion_7"
+    },
+    {
+        "subject": "Dick_Greco",
+        "relation": "graduatedFrom",
+        "object": "University_of_Tampa",
+        "source_url": "https://en.wikipedia.org/wiki/Dick_Greco",
+        "rule_id": "R2_educationAssociatedWithRegion",
+        "origin": "Gemini API",
+        "verification_status": "grounded_in_kg",
+        "fact_name": "gemini_R2_educationAssociatedWithRegion_8"
+    }
+]

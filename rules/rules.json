@@ -1,0 +1,33 @@
+
+[
+    {
+        "rule_text": "bornInRegion(X,Y) <-0 wasBornIn(X,Z), isLocatedIn(Z,Y)",
+        "name": "R1_bornInRegion",
+        "infer_edges": true,
+        "set_static": false
+    },
+    {
+        "rule_text": "educationAssociatedWithRegion(X,Y) <-0 graduatedFrom(X,Z), isLocatedIn(Z,Y)",
+        "name": "R2_educationAssociatedWithRegion",
+        "infer_edges": true,
+        "set_static": false
+    },
+    {
+        "rule_text": "hasAcademicGrandAdvisor(X,Y) <-0 hasAcademicAdvisor(X,Z), hasAcademicAdvisor(Z,Y)",
+        "name": "R3_hasAcademicGrandAdvisor",
+        "infer_edges": true,
+        "set_static": false
+    },
+    {
+        "rule_text": "actedUnderDirector(X,Y) <-0 actedIn(X,Z), directed(Y,Z)",
+        "name": "R4_actedUnderDirector",
+        "infer_edges": true,
+        "set_static": false
+    },
+    {
+        "rule_text": "hasGrandchild(X,Y) <-0 hasChild(X,Z), hasChild(Z,Y)",
+        "name": "R5_hasGrandchild",
+        "infer_edges": true,
+        "set_static": false
+    }
+]

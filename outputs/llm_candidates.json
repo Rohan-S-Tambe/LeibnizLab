@@ -1,0 +1,218 @@
+[
+    {
+        "subject": "André_Derain",
+        "relation": "wasBornIn",
+        "object": "Chatou",
+        "source_url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Derain",
+        "rule_id": "R1_bornInRegion",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Wynonna_Judd",
+        "relation": "wasBornIn",
+        "object": "Ashland,_Kentucky",
+        "source_url": "https://en.wikipedia.org/wiki/Wynonna_Judd",
+        "rule_id": "R1_bornInRegion",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Naomi_Judd",
+        "relation": "wasBornIn",
+        "object": "Ashland,_Kentucky",
+        "source_url": "https://en.wikipedia.org/wiki/Naomi_Judd",
+        "rule_id": "R1_bornInRegion",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Otto_Jespersen",
+        "relation": "wasBornIn",
+        "object": "Randers",
+        "source_url": "https://en.wikipedia.org/wiki/Otto_Jespersen",
+        "rule_id": "R1_bornInRegion",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Emmelie_de_Forest",
+        "relation": "wasBornIn",
+        "object": "Randers",
+        "source_url": "https://en.wikipedia.org/wiki/Emmelie_de_Forest",
+        "rule_id": "R1_bornInRegion",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Bob_Martinez",
+        "relation": "graduatedFrom",
+        "object": "University_of_Tampa",
+        "source_url": "https://en.wikipedia.org/wiki/Bob_Martinez",
+        "rule_id": "R2_educationAssociatedWithRegion",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Chyna",
+        "relation": "graduatedFrom",
+        "object": "University_of_Tampa",
+        "source_url": "https://en.wikipedia.org/wiki/Chyna",
+        "rule_id": "R2_educationAssociatedWithRegion",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Dick_Greco",
+        "relation": "graduatedFrom",
+        "object": "University_of_Tampa",
+        "source_url": "https://en.wikipedia.org/wiki/Dick_Greco",
+        "rule_id": "R2_educationAssociatedWithRegion",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Juan_Camilo_Mouriño",
+        "relation": "graduatedFrom",
+        "object": "University_of_Tampa",
+        "source_url": "https://en.wikipedia.org/wiki/Juan_Camilo_Mouri%C3%B1o",
+        "rule_id": "R2_educationAssociatedWithRegion",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Subrahmanyan_Chandrasekhar",
+        "relation": "hasAcademicAdvisor",
+        "object": "Ralph_Fowler",
+        "source_url": "https://mathgenealogy.org/id.php?id=38586",
+        "rule_id": "R3_hasAcademicGrandAdvisor",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Max_Born",
+        "relation": "hasAcademicAdvisor",
+        "object": "Carl_Runge",
+        "source_url": "https://mathgenealogy.org/id.php?id=23389",
+        "rule_id": "R3_hasAcademicGrandAdvisor",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "C._R._Rao",
+        "relation": "hasAcademicAdvisor",
+        "object": "Ronald_Fisher",
+        "source_url": "https://mathgenealogy.org/id.php?id=49487",
+        "rule_id": "R3_hasAcademicGrandAdvisor",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Lipót_Fejér",
+        "relation": "hasAcademicAdvisor",
+        "object": "Hermann_Schwarz",
+        "source_url": "https://mathgenealogy.org/id.php?id=17861",
+        "rule_id": "R3_hasAcademicGrandAdvisor",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Paul_Langevin",
+        "relation": "hasAcademicAdvisor",
+        "object": "Pierre_Curie",
+        "source_url": "https://en.wikipedia.org/wiki/Paul_Langevin",
+        "rule_id": "R3_hasAcademicGrandAdvisor",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Naomi_Watts",
+        "relation": "actedIn",
+        "object": "Mulholland_Drive_(film)",
+        "source_url": "https://en.wikipedia.org/wiki/Mulholland_Drive_(film)",
+        "rule_id": "R4_actedUnderDirector",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Adam_Sandler",
+        "relation": "actedIn",
+        "object": "Punch-Drunk_Love",
+        "source_url": "https://en.wikipedia.org/wiki/Punch-Drunk_Love",
+        "rule_id": "R4_actedUnderDirector",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Burt_Lancaster",
+        "relation": "actedIn",
+        "object": "The_Killers_(1946_film)",
+        "source_url": "https://en.wikipedia.org/wiki/The_Killers_(1946_film)",
+        "rule_id": "R4_actedUnderDirector",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Kevin_Kline",
+        "relation": "actedIn",
+        "object": "I_Love_You_to_Death",
+        "source_url": "https://en.wikipedia.org/wiki/I_Love_You_to_Death",
+        "rule_id": "R4_actedUnderDirector",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Richard_Gere",
+        "relation": "actedIn",
+        "object": "Power_(1986_film)",
+        "source_url": "https://en.wikipedia.org/wiki/Power_(1986_film)",
+        "rule_id": "R4_actedUnderDirector",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Casimir_IV_Jagiellon",
+        "relation": "hasChild",
+        "object": "Sigismund_I_the_Old",
+        "source_url": "https://en.wikipedia.org/wiki/Casimir_IV_Jagiellon",
+        "rule_id": "R5_hasGrandchild",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Afonso_V_of_Portugal",
+        "relation": "hasChild",
+        "object": "John_II_of_Portugal",
+        "source_url": "https://en.wikipedia.org/wiki/Afonso_V_of_Portugal",
+        "rule_id": "R5_hasGrandchild",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Cleopatra_Thea",
+        "relation": "hasChild",
+        "object": "Antiochus_VIII_Grypus",
+        "source_url": "https://en.wikipedia.org/wiki/Cleopatra_Thea",
+        "rule_id": "R5_hasGrandchild",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Charles_II,_Duke_of_Parma",
+        "relation": "hasChild",
+        "object": "Charles_III,_Duke_of_Parma",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_II,_Duke_of_Parma",
+        "rule_id": "R5_hasGrandchild",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Jean_II,_Duke_of_Alençon",
+        "relation": "hasChild",
+        "object": "René,_Duke_of_Alençon",
+        "source_url": "https://en.wikipedia.org/wiki/Jean_II,_Duke_of_Alen%C3%A7on",
+        "rule_id": "R5_hasGrandchild",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    }
+]
