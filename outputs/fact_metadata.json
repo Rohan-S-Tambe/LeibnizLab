@@ -48,5 +48,75 @@
         "origin": "Gemini API",
         "verification_status": "grounded_in_kg",
         "fact_name": "gemini_R2_educationAssociatedWithRegion_8"
+    },
+    {
+        "subject": "Subrahmanyan_Chandrasekhar",
+        "relation": "hasAcademicAdvisor",
+        "object": "Ralph_Fowler",
+        "source_url": "https://mathgenealogy.org/id.php?id=38586",
+        "rule_id": "R3_hasAcademicGrandAdvisor",
+        "origin": "Gemini API",
+        "verification_status": "grounded_in_kg",
+        "fact_name": "gemini_R3_hasAcademicGrandAdvisor_10"
+    },
+    {
+        "subject": "Max_Born",
+        "relation": "hasAcademicAdvisor",
+        "object": "Carl_Runge",
+        "source_url": "https://mathgenealogy.org/id.php?id=23389",
+        "rule_id": "R3_hasAcademicGrandAdvisor",
+        "origin": "Gemini API",
+        "verification_status": "grounded_in_kg",
+        "fact_name": "gemini_R3_hasAcademicGrandAdvisor_11"
+    },
+    {
+        "subject": "Afonso_V_of_Portugal",
+        "relation": "hasChild",
+        "object": "John_II_of_Portugal",
+        "source_url": "https://en.wikipedia.org/wiki/Afonso_V_of_Portugal",
+        "rule_id": "R5_hasGrandchild",
+        "origin": "Gemini API",
+        "verification_status": "grounded_in_kg",
+        "fact_name": "gemini_R5_hasGrandchild_16"
+    },
+    {
+        "subject": "Mary_Lynn_Rajskub",
+        "relation": "actedIn",
+        "object": "Punch-Drunk_Love",
+        "source_url": "https://en.wikipedia.org/wiki/Punch-Drunk_Love",
+        "rule_id": "R4_actedUnderDirector",
+        "origin": "Gemini API",
+        "verification_status": "grounded_in_kg",
+        "fact_name": "gemini_R4_actedUnderDirector_20"
+    },
+    {
+        "subject": "Philip_Seymour_Hoffman",
+        "relation": "actedIn",
+        "object": "Punch-Drunk_Love",
+        "source_url": "https://en.wikipedia.org/wiki/Punch-Drunk_Love",
+        "rule_id": "R4_actedUnderDirector",
+        "origin": "Gemini API",
+        "verification_status": "grounded_in_kg",
+        "fact_name": "gemini_R4_actedUnderDirector_21"
+    },
+    {
+        "subject": "Rosie_Perez",
+        "relation": "actedIn",
+        "object": "I_Love_You_to_Death",
+        "source_url": "https://en.wikipedia.org/wiki/I_Love_You_to_Death",
+        "rule_id": "R4_actedUnderDirector",
+        "origin": "Gemini API",
+        "verification_status": "grounded_in_kg",
+        "fact_name": "gemini_R4_actedUnderDirector_22"
+    },
+    {
+        "subject": "Brian_Keith",
+        "relation": "actedIn",
+        "object": "The_Yakuza",
+        "source_url": "https://en.wikipedia.org/wiki/The_Yakuza",
+        "rule_id": "R4_actedUnderDirector",
+        "origin": "Gemini API",
+        "verification_status": "grounded_in_kg",
+        "fact_name": "gemini_R4_actedUnderDirector_23"
     }
 ]

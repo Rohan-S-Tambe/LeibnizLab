@@ -1,3 +1,4 @@
+
 # Findings Summary
 
 ## 1. Objective
@@ -14,11 +15,16 @@ The YAGO3-10 training dataset was used as the domain knowledge graph. Analysis o
 
 The dataset was converted into a directed GraphML knowledge graph containing 123,143 nodes and 792,604 edges. Multiple relationships between the same pair of entities were preserved as edge attributes.
 
+Due to the computational overhead associated with inference over the complete knowledge graph, a targeted knowledge graph was constructed by extracting existing relationships relevant to the accepted LLM-generated facts.
+
+The targeted graph contained 37 nodes, 17 directed edges, and 17 supporting YAGO relationship facts.
+
 ## 3. Logical Rules
 
 Five meaningful logical rules were developed based on existing relationships in the knowledge graph:
 
 | Rule | Inferred Relationship |
+|---|---|
 | R1 | bornInRegion |
 | R2 | educationAssociatedWithRegion |
 | R3 | hasAcademicGrandAdvisor |
@@ -31,26 +37,67 @@ Each rule combines two relationship facts to infer a new relationship between en
 
 The Google Gemini API was used to generate candidate facts that could support the grounding of the five logical rules.
 
-A total of 24 candidate facts were generated. These were subsequently filtered based on:
+Initially, 24 candidate facts were generated using Gemini 3.8 Flash. Additional candidates for R4 were subsequently generated using Gemini 3.5 Flash Lite because none of the original R4 candidates satisfied the filtering requirements.
+
+Following the replacement of the original R4 candidates, the final candidate dataset contained 23 facts.
+
+These were filtered based on:
 
 - Whether the fact already existed in the training dataset.
 - Whether a supporting relationship existed in the knowledge graph.
 - Whether the entity identifiers were compatible with PyReason.
 
-Following filtration, five candidate facts were retained and converted into PyReason-compatible JSON format.
+Following filtration, twelve candidate facts were retained and converted into PyReason-compatible JSON format, resulting in an acceptance rate of 52.17%.
 
 The filtering process established structural compatibility with the knowledge graph rather than independently verifying the factual accuracy of every LLM-generated claim.
 
 ## 5. PyReason Inference
 
-PyReason successfully loaded the complete knowledge graph, all five logical rules, and the five prepared LLM-generated facts.
+Initial inference over the complete knowledge graph encountered substantial computational overhead at the initial timestep. This challenge was addressed by constructing a targeted knowledge graph containing the supporting relationships required to ground the logical rules.
 
-However, inference over the full knowledge graph encountered substantial computational overhead at the initial timestep. Execution was discontinued before inference results could be obtained.
+PyReason successfully loaded the targeted knowledge graph, all five logical rules, and the twelve prepared LLM-generated facts.
 
-Consequently, successful rule firing and the contribution of individual LLM-generated facts to inferred relationships have not yet been confirmed.
+Inference converged at timestep 0 after two fixed-point iterations. All five logical rules successfully fired, producing 27 inferred relationships.
 
-## 6. Preliminary Conclusion
+| Rule | Accepted LLM Facts | Inferred Relationships |
+|---|---:|---:|
+| R1 | 2 | 6 |
+| R2 | 3 | 9 |
+| R3 | 2 | 6 |
+| R4 | 4 | 4 |
+| R5 | 1 | 2 |
+| **Total** | **12** | **27** |
 
-The project established a pipeline for integrating LLM-generated facts with an existing knowledge graph using PyReason. The candidate generation and filtering stages demonstrated the importance of grounding LLM outputs in existing knowledge and ensuring compatibility with symbolic reasoning systems.
+The final inference generated 56 edge trace records, consisting of:
 
-The primary limitation encountered was the computational cost of inference over a large-scale knowledge graph. Further optimization and successful inference execution are required to evaluate the effectiveness of the proposed rules conclusively.
+- 12 LLM-generated facts
+- 17 existing knowledge graph facts
+- 27 inferred relationships
+
+All inferred relationships transitioned from an unknown interval of [0,1] to [1,1] under the supplied premises, with no logical inconsistencies reported by PyReason.
+
+For example, the LLM-generated fact:
+
+`actedIn(Philip_Seymour_Hoffman, Punch-Drunk_Love)`
+
+was combined with the existing YAGO fact:
+
+`directed(Paul_Thomas_Anderson, Punch-Drunk_Love)`
+
+to infer:
+
+`actedUnderDirector(Philip_Seymour_Hoffman, Paul_Thomas_Anderson)`
+
+The inference trace records the responsible logical rule and supporting relationships for every inferred conclusion, demonstrating the contribution of both LLM-generated facts and existing knowledge graph relationships.
+
+## 6. Conclusion
+
+The project successfully established a pipeline for integrating LLM-generated facts with an existing knowledge graph using PyReason. All five logical rules successfully fired, producing 27 inferred relationships from 12 LLM-generated facts and 17 existing knowledge graph facts.
+
+The candidate generation and filtering stages demonstrated the importance of grounding LLM outputs in existing knowledge and ensuring compatibility with symbolic reasoning systems.
+
+The computational challenges encountered during full-graph inference were addressed by extracting a targeted knowledge graph containing relevant supporting relationships.
+
+The primary limitations of this experiment are that inference was performed on a targeted subset of YAGO3-10, duplicate detection was limited to the training dataset, and the factual accuracy of LLM-generated claims was not independently verified.
+
+Overall, the experiment demonstrates how LLM-generated facts can supplement existing knowledge graphs, while symbolic reasoning provides a structured and explainable mechanism for deriving new relationships.

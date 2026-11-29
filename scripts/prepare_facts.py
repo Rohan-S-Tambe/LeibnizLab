@@ -3,28 +3,22 @@ import json
 import re
 import pandas as pd
 from pathlib import Path
+from collections import Counter
 
 print("Preparing PyReason facts...")
 
-# Load the YAGO knowledge graph dataset
 df = pd.read_csv("data/train.csv", dtype=str)
 
-# Load Gemini-generated candidate facts
 with open("outputs/llm_candidates.json", encoding="utf-8") as file:
     candidates = json.load(file)
 
-# Store existing YAGO relationships
-kg_facts = set(
-    zip(df["head"], df["relation"], df["tail"])
-)
+kg_facts = set(zip(df["head"], df["relation"], df["tail"]))
 
-# PyReason-compatible entity identifier pattern
-valid_entity = re.compile(
-    r"[a-zA-Z0-9_][a-zA-Z0-9_.@-]*"
-)
+valid_entity = re.compile(r"[a-zA-Z0-9_][a-zA-Z0-9_.@-]*")
 
 prepared_facts = []
 metadata = []
+rule_counts = Counter()
 
 for index, fact in enumerate(candidates, start=1):
 
@@ -33,18 +27,17 @@ for index, fact in enumerate(candidates, start=1):
     obj = fact["object"]
     rule = fact["rule_id"]
 
-    # Exclude unsupported entity identifiers
     if not all(
         valid_entity.fullmatch(entity)
         for entity in [subject, obj]
     ):
+        print(f"Excluded: {subject}, {obj} - unsupported identifier")
         continue
 
-    # Exclude facts already present in YAGO
     if (subject, relation, obj) in kg_facts:
+        print(f"Excluded: {subject}, {obj} - already in KG")
         continue
 
-    # Find existing KG relationships that complete the rule
     if rule in [
         "R1_bornInRegion",
         "R2_educationAssociatedWithRegion"
@@ -56,8 +49,11 @@ for index, fact in enumerate(candidates, start=1):
 
     elif rule == "R3_hasAcademicGrandAdvisor":
         support = df[
-            (df["head"] == obj) &
-            (df["relation"] == "hasAcademicAdvisor")
+            (df["relation"] == "hasAcademicAdvisor") &
+            (
+                (df["head"] == obj) |
+                (df["tail"] == subject)
+            )
         ]
 
     elif rule == "R4_actedUnderDirector":
@@ -68,14 +64,18 @@ for index, fact in enumerate(candidates, start=1):
 
     elif rule == "R5_hasGrandchild":
         support = df[
-            (df["head"] == obj) &
-            (df["relation"] == "hasChild")
+            (df["relation"] == "hasChild") &
+            (
+                (df["head"] == obj) |
+                (df["tail"] == subject)
+            )
         ]
 
     else:
         continue
 
     if support.empty:
+        print(f"Excluded: {subject}, {obj} - no KG support")
         continue
 
     fact_name = f"gemini_{rule}_{index}"
@@ -94,7 +94,10 @@ for index, fact in enumerate(candidates, start=1):
         "verification_status": "grounded_in_kg"
     })
 
-# Save PyReason-compatible facts
+    rule_counts[rule] += 1
+
+    print(f"Accepted: {relation}({subject},{obj})")
+
 Path("outputs").mkdir(exist_ok=True)
 
 with open(
@@ -104,7 +107,6 @@ with open(
 ) as file:
     json.dump(prepared_facts, file, indent=4)
 
-# Save original sources and provenance
 with open(
     "outputs/fact_metadata.json",
     "w",
@@ -115,5 +117,17 @@ with open(
 print("\nFACT PREPARATION COMPLETE")
 print(f"Original candidates: {len(candidates)}")
 print(f"Prepared facts: {len(prepared_facts)}")
-print("Saved to outputs/llm_facts.json")
+
+print("\nFACT COVERAGE BY RULE")
+
+for rule in [
+    "R1_bornInRegion",
+    "R2_educationAssociatedWithRegion",
+    "R3_hasAcademicGrandAdvisor",
+    "R4_actedUnderDirector",
+    "R5_hasGrandchild"
+]:
+    print(f"{rule}: {rule_counts[rule]}")
+
+print("\nSaved to outputs/llm_facts.json")
 print("Saved metadata to outputs/fact_metadata.json")

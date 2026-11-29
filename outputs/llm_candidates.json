@@ -126,51 +126,6 @@
         "verification_status": "pending"
     },
     {
-        "subject": "Naomi_Watts",
-        "relation": "actedIn",
-        "object": "Mulholland_Drive_(film)",
-        "source_url": "https://en.wikipedia.org/wiki/Mulholland_Drive_(film)",
-        "rule_id": "R4_actedUnderDirector",
-        "origin": "Gemini API",
-        "verification_status": "pending"
-    },
-    {
-        "subject": "Adam_Sandler",
-        "relation": "actedIn",
-        "object": "Punch-Drunk_Love",
-        "source_url": "https://en.wikipedia.org/wiki/Punch-Drunk_Love",
-        "rule_id": "R4_actedUnderDirector",
-        "origin": "Gemini API",
-        "verification_status": "pending"
-    },
-    {
-        "subject": "Burt_Lancaster",
-        "relation": "actedIn",
-        "object": "The_Killers_(1946_film)",
-        "source_url": "https://en.wikipedia.org/wiki/The_Killers_(1946_film)",
-        "rule_id": "R4_actedUnderDirector",
-        "origin": "Gemini API",
-        "verification_status": "pending"
-    },
-    {
-        "subject": "Kevin_Kline",
-        "relation": "actedIn",
-        "object": "I_Love_You_to_Death",
-        "source_url": "https://en.wikipedia.org/wiki/I_Love_You_to_Death",
-        "rule_id": "R4_actedUnderDirector",
-        "origin": "Gemini API",
-        "verification_status": "pending"
-    },
-    {
-        "subject": "Richard_Gere",
-        "relation": "actedIn",
-        "object": "Power_(1986_film)",
-        "source_url": "https://en.wikipedia.org/wiki/Power_(1986_film)",
-        "rule_id": "R4_actedUnderDirector",
-        "origin": "Gemini API",
-        "verification_status": "pending"
-    },
-    {
         "subject": "Casimir_IV_Jagiellon",
         "relation": "hasChild",
         "object": "Sigismund_I_the_Old",
@@ -212,6 +167,42 @@
         "object": "René,_Duke_of_Alençon",
         "source_url": "https://en.wikipedia.org/wiki/Jean_II,_Duke_of_Alen%C3%A7on",
         "rule_id": "R5_hasGrandchild",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Mary_Lynn_Rajskub",
+        "relation": "actedIn",
+        "object": "Punch-Drunk_Love",
+        "source_url": "https://en.wikipedia.org/wiki/Punch-Drunk_Love",
+        "rule_id": "R4_actedUnderDirector",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Philip_Seymour_Hoffman",
+        "relation": "actedIn",
+        "object": "Punch-Drunk_Love",
+        "source_url": "https://en.wikipedia.org/wiki/Punch-Drunk_Love",
+        "rule_id": "R4_actedUnderDirector",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Rosie_Perez",
+        "relation": "actedIn",
+        "object": "I_Love_You_to_Death",
+        "source_url": "https://en.wikipedia.org/wiki/I_Love_You_to_Death",
+        "rule_id": "R4_actedUnderDirector",
+        "origin": "Gemini API",
+        "verification_status": "pending"
+    },
+    {
+        "subject": "Brian_Keith",
+        "relation": "actedIn",
+        "object": "The_Yakuza",
+        "source_url": "https://en.wikipedia.org/wiki/The_Yakuza",
+        "rule_id": "R4_actedUnderDirector",
         "origin": "Gemini API",
         "verification_status": "pending"
     }

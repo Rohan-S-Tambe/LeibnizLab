@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="directed" attr.type="long" />
+  <key id="d2" for="edge" attr.name="hasChild" attr.type="long" />
+  <key id="d1" for="edge" attr.name="hasAcademicAdvisor" attr.type="long" />
+  <key id="d0" for="edge" attr.name="isLocatedIn" attr.type="long" />
+  <graph edgedefault="directed">
+    <node id="Otto_Jespersen" />
+    <node id="Randers" />
+    <node id="Randers_Municipality" />
+    <node id="Central_Denmark_Region" />
+    <node id="Denmark" />
+    <node id="Emmelie_de_Forest" />
+    <node id="Bob_Martinez" />
+    <node id="University_of_Tampa" />
+    <node id="United_States" />
+    <node id="Florida" />
+    <node id="Tampa,_Florida" />
+    <node id="Chyna" />
+    <node id="Dick_Greco" />
+    <node id="Subrahmanyan_Chandrasekhar" />
+    <node id="Ralph_Fowler" />
+    <node id="Jeremiah_P._Ostriker" />
+    <node id="Max_Born" />
+    <node id="Carl_Runge" />
+    <node id="Victor_Weisskopf" />
+    <node id="Friedrich_Hund" />
+    <node id="Pascual_Jordan" />
+    <node id="J._Robert_Oppenheimer" />
+    <node id="Herbert_S._Green" />
+    <node id="Afonso_V_of_Portugal" />
+    <node id="John_II_of_Portugal" />
+    <node id="Edward,_King_of_Portugal" />
+    <node id="Eleanor_of_Aragon,_Queen_of_Portugal" />
+    <node id="Mary_Lynn_Rajskub" />
+    <node id="Punch-Drunk_Love" />
+    <node id="Paul_Thomas_Anderson" />
+    <node id="Philip_Seymour_Hoffman" />
+    <node id="Rosie_Perez" />
+    <node id="I_Love_You_to_Death" />
+    <node id="Lawrence_Kasdan" />
+    <node id="Brian_Keith" />
+    <node id="The_Yakuza" />
+    <node id="Sydney_Pollack" />
+    <edge source="Randers" target="Randers_Municipality">
+      <data key="d0">1</data>
+    </edge>
+    <edge source="Randers" target="Central_Denmark_Region">
+      <data key="d0">1</data>
+    </edge>
+    <edge source="Randers" target="Denmark">
+      <data key="d0">1</data>
+    </edge>
+    <edge source="University_of_Tampa" target="United_States">
+      <data key="d0">1</data>
+    </edge>
+    <edge source="University_of_Tampa" target="Florida">
+      <data key="d0">1</data>
+    </edge>
+    <edge source="University_of_Tampa" target="Tampa,_Florida">
+      <data key="d0">1</data>
+    </edge>
+    <edge source="Jeremiah_P._Ostriker" target="Subrahmanyan_Chandrasekhar">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="Victor_Weisskopf" target="Max_Born">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="Friedrich_Hund" target="Max_Born">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="Pascual_Jordan" target="Max_Born">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="J._Robert_Oppenheimer" target="Max_Born">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="Herbert_S._Green" target="Max_Born">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="Edward,_King_of_Portugal" target="Afonso_V_of_Portugal">
+      <data key="d2">1</data>
+    </edge>
+    <edge source="Eleanor_of_Aragon,_Queen_of_Portugal" target="Afonso_V_of_Portugal">
+      <data key="d2">1</data>
+    </edge>
+    <edge source="Paul_Thomas_Anderson" target="Punch-Drunk_Love">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="Lawrence_Kasdan" target="I_Love_You_to_Death">
+      <data key="d3">1</data>
+    </edge>
+    <edge source="Sydney_Pollack" target="The_Yakuza">
+      <data key="d3">1</data>
+    </edge>
+  </graph>
+</graphml>

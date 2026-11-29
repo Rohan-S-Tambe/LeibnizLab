@@ -33,5 +33,54 @@
         "start_time": 0,
         "end_time": 0,
         "static": false
+    },
+    {
+        "fact_text": "hasAcademicAdvisor(Subrahmanyan_Chandrasekhar,Ralph_Fowler)",
+        "name": "gemini_R3_hasAcademicGrandAdvisor_10",
+        "start_time": 0,
+        "end_time": 0,
+        "static": false
+    },
+    {
+        "fact_text": "hasAcademicAdvisor(Max_Born,Carl_Runge)",
+        "name": "gemini_R3_hasAcademicGrandAdvisor_11",
+        "start_time": 0,
+        "end_time": 0,
+        "static": false
+    },
+    {
+        "fact_text": "hasChild(Afonso_V_of_Portugal,John_II_of_Portugal)",
+        "name": "gemini_R5_hasGrandchild_16",
+        "start_time": 0,
+        "end_time": 0,
+        "static": false
+    },
+    {
+        "fact_text": "actedIn(Mary_Lynn_Rajskub,Punch-Drunk_Love)",
+        "name": "gemini_R4_actedUnderDirector_20",
+        "start_time": 0,
+        "end_time": 0,
+        "static": false
+    },
+    {
+        "fact_text": "actedIn(Philip_Seymour_Hoffman,Punch-Drunk_Love)",
+        "name": "gemini_R4_actedUnderDirector_21",
+        "start_time": 0,
+        "end_time": 0,
+        "static": false
+    },
+    {
+        "fact_text": "actedIn(Rosie_Perez,I_Love_You_to_Death)",
+        "name": "gemini_R4_actedUnderDirector_22",
+        "start_time": 0,
+        "end_time": 0,
+        "static": false
+    },
+    {
+        "fact_text": "actedIn(Brian_Keith,The_Yakuza)",
+        "name": "gemini_R4_actedUnderDirector_23",
+        "start_time": 0,
+        "end_time": 0,
+        "static": false
     }
 ]

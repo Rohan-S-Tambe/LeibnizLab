@@ -1,0 +1,57 @@
+Time,Fixed-Point-Operation,Edge,Label,Old Bound,New Bound,Occurred Due To,Consistent,Triggered By,Inconsistency Message,Clause-1,Clause-2
+0,0,"('Otto_Jespersen', 'Randers')",wasBornIn,"[0.0,1.0]","[1.0,1.0]",gemini_R1_bornInRegion_4,True,Fact,,,
+0,0,"('Emmelie_de_Forest', 'Randers')",wasBornIn,"[0.0,1.0]","[1.0,1.0]",gemini_R1_bornInRegion_5,True,Fact,,,
+0,0,"('Bob_Martinez', 'University_of_Tampa')",graduatedFrom,"[0.0,1.0]","[1.0,1.0]",gemini_R2_educationAssociatedWithRegion_6,True,Fact,,,
+0,0,"('Chyna', 'University_of_Tampa')",graduatedFrom,"[0.0,1.0]","[1.0,1.0]",gemini_R2_educationAssociatedWithRegion_7,True,Fact,,,
+0,0,"('Dick_Greco', 'University_of_Tampa')",graduatedFrom,"[0.0,1.0]","[1.0,1.0]",gemini_R2_educationAssociatedWithRegion_8,True,Fact,,,
+0,0,"('Subrahmanyan_Chandrasekhar', 'Ralph_Fowler')",hasAcademicAdvisor,"[0.0,1.0]","[1.0,1.0]",gemini_R3_hasAcademicGrandAdvisor_10,True,Fact,,,
+0,0,"('Max_Born', 'Carl_Runge')",hasAcademicAdvisor,"[0.0,1.0]","[1.0,1.0]",gemini_R3_hasAcademicGrandAdvisor_11,True,Fact,,,
+0,0,"('Afonso_V_of_Portugal', 'John_II_of_Portugal')",hasChild,"[0.0,1.0]","[1.0,1.0]",gemini_R5_hasGrandchild_16,True,Fact,,,
+0,0,"('Mary_Lynn_Rajskub', 'Punch-Drunk_Love')",actedIn,"[0.0,1.0]","[1.0,1.0]",gemini_R4_actedUnderDirector_20,True,Fact,,,
+0,0,"('Philip_Seymour_Hoffman', 'Punch-Drunk_Love')",actedIn,"[0.0,1.0]","[1.0,1.0]",gemini_R4_actedUnderDirector_21,True,Fact,,,
+0,0,"('Rosie_Perez', 'I_Love_You_to_Death')",actedIn,"[0.0,1.0]","[1.0,1.0]",gemini_R4_actedUnderDirector_22,True,Fact,,,
+0,0,"('Brian_Keith', 'The_Yakuza')",actedIn,"[0.0,1.0]","[1.0,1.0]",gemini_R4_actedUnderDirector_23,True,Fact,,,
+0,0,"('Randers', 'Randers_Municipality')",isLocatedIn,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('Randers', 'Central_Denmark_Region')",isLocatedIn,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('Randers', 'Denmark')",isLocatedIn,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('University_of_Tampa', 'United_States')",isLocatedIn,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('University_of_Tampa', 'Florida')",isLocatedIn,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('University_of_Tampa', 'Tampa,_Florida')",isLocatedIn,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('Jeremiah_P._Ostriker', 'Subrahmanyan_Chandrasekhar')",hasAcademicAdvisor,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('Victor_Weisskopf', 'Max_Born')",hasAcademicAdvisor,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('Friedrich_Hund', 'Max_Born')",hasAcademicAdvisor,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('Pascual_Jordan', 'Max_Born')",hasAcademicAdvisor,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('J._Robert_Oppenheimer', 'Max_Born')",hasAcademicAdvisor,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('Herbert_S._Green', 'Max_Born')",hasAcademicAdvisor,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('Edward,_King_of_Portugal', 'Afonso_V_of_Portugal')",hasChild,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('Eleanor_of_Aragon,_Queen_of_Portugal', 'Afonso_V_of_Portugal')",hasChild,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('Paul_Thomas_Anderson', 'Punch-Drunk_Love')",directed,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('Lawrence_Kasdan', 'I_Love_You_to_Death')",directed,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,0,"('Sydney_Pollack', 'The_Yakuza')",directed,"[0.0,1.0]","[1.0,1.0]",graph-attribute-fact,True,Fact,,,
+0,1,"('Otto_Jespersen', 'Randers_Municipality')",bornInRegion,"[0.0,1.0]","[1.0,1.0]",R1_bornInRegion,True,Rule,,"[('Otto_Jespersen', 'Randers')]","[('Randers', 'Randers_Municipality')]"
+0,1,"('Otto_Jespersen', 'Central_Denmark_Region')",bornInRegion,"[0.0,1.0]","[1.0,1.0]",R1_bornInRegion,True,Rule,,"[('Otto_Jespersen', 'Randers')]","[('Randers', 'Central_Denmark_Region')]"
+0,1,"('Otto_Jespersen', 'Denmark')",bornInRegion,"[0.0,1.0]","[1.0,1.0]",R1_bornInRegion,True,Rule,,"[('Otto_Jespersen', 'Randers')]","[('Randers', 'Denmark')]"
+0,1,"('Emmelie_de_Forest', 'Randers_Municipality')",bornInRegion,"[0.0,1.0]","[1.0,1.0]",R1_bornInRegion,True,Rule,,"[('Emmelie_de_Forest', 'Randers')]","[('Randers', 'Randers_Municipality')]"
+0,1,"('Emmelie_de_Forest', 'Central_Denmark_Region')",bornInRegion,"[0.0,1.0]","[1.0,1.0]",R1_bornInRegion,True,Rule,,"[('Emmelie_de_Forest', 'Randers')]","[('Randers', 'Central_Denmark_Region')]"
+0,1,"('Emmelie_de_Forest', 'Denmark')",bornInRegion,"[0.0,1.0]","[1.0,1.0]",R1_bornInRegion,True,Rule,,"[('Emmelie_de_Forest', 'Randers')]","[('Randers', 'Denmark')]"
+0,1,"('Bob_Martinez', 'United_States')",educationAssociatedWithRegion,"[0.0,1.0]","[1.0,1.0]",R2_educationAssociatedWithRegion,True,Rule,,"[('Bob_Martinez', 'University_of_Tampa')]","[('University_of_Tampa', 'United_States')]"
+0,1,"('Bob_Martinez', 'Florida')",educationAssociatedWithRegion,"[0.0,1.0]","[1.0,1.0]",R2_educationAssociatedWithRegion,True,Rule,,"[('Bob_Martinez', 'University_of_Tampa')]","[('University_of_Tampa', 'Florida')]"
+0,1,"('Bob_Martinez', 'Tampa,_Florida')",educationAssociatedWithRegion,"[0.0,1.0]","[1.0,1.0]",R2_educationAssociatedWithRegion,True,Rule,,"[('Bob_Martinez', 'University_of_Tampa')]","[('University_of_Tampa', 'Tampa,_Florida')]"
+0,1,"('Chyna', 'United_States')",educationAssociatedWithRegion,"[0.0,1.0]","[1.0,1.0]",R2_educationAssociatedWithRegion,True,Rule,,"[('Chyna', 'University_of_Tampa')]","[('University_of_Tampa', 'United_States')]"
+0,1,"('Chyna', 'Florida')",educationAssociatedWithRegion,"[0.0,1.0]","[1.0,1.0]",R2_educationAssociatedWithRegion,True,Rule,,"[('Chyna', 'University_of_Tampa')]","[('University_of_Tampa', 'Florida')]"
+0,1,"('Chyna', 'Tampa,_Florida')",educationAssociatedWithRegion,"[0.0,1.0]","[1.0,1.0]",R2_educationAssociatedWithRegion,True,Rule,,"[('Chyna', 'University_of_Tampa')]","[('University_of_Tampa', 'Tampa,_Florida')]"
+0,1,"('Dick_Greco', 'United_States')",educationAssociatedWithRegion,"[0.0,1.0]","[1.0,1.0]",R2_educationAssociatedWithRegion,True,Rule,,"[('Dick_Greco', 'University_of_Tampa')]","[('University_of_Tampa', 'United_States')]"
+0,1,"('Dick_Greco', 'Florida')",educationAssociatedWithRegion,"[0.0,1.0]","[1.0,1.0]",R2_educationAssociatedWithRegion,True,Rule,,"[('Dick_Greco', 'University_of_Tampa')]","[('University_of_Tampa', 'Florida')]"
+0,1,"('Dick_Greco', 'Tampa,_Florida')",educationAssociatedWithRegion,"[0.0,1.0]","[1.0,1.0]",R2_educationAssociatedWithRegion,True,Rule,,"[('Dick_Greco', 'University_of_Tampa')]","[('University_of_Tampa', 'Tampa,_Florida')]"
+0,1,"('Jeremiah_P._Ostriker', 'Ralph_Fowler')",hasAcademicGrandAdvisor,"[0.0,1.0]","[1.0,1.0]",R3_hasAcademicGrandAdvisor,True,Rule,,"[('Jeremiah_P._Ostriker', 'Subrahmanyan_Chandrasekhar')]","[('Subrahmanyan_Chandrasekhar', 'Ralph_Fowler')]"
+0,1,"('Victor_Weisskopf', 'Carl_Runge')",hasAcademicGrandAdvisor,"[0.0,1.0]","[1.0,1.0]",R3_hasAcademicGrandAdvisor,True,Rule,,"[('Victor_Weisskopf', 'Max_Born')]","[('Max_Born', 'Carl_Runge')]"
+0,1,"('Friedrich_Hund', 'Carl_Runge')",hasAcademicGrandAdvisor,"[0.0,1.0]","[1.0,1.0]",R3_hasAcademicGrandAdvisor,True,Rule,,"[('Friedrich_Hund', 'Max_Born')]","[('Max_Born', 'Carl_Runge')]"
+0,1,"('Pascual_Jordan', 'Carl_Runge')",hasAcademicGrandAdvisor,"[0.0,1.0]","[1.0,1.0]",R3_hasAcademicGrandAdvisor,True,Rule,,"[('Pascual_Jordan', 'Max_Born')]","[('Max_Born', 'Carl_Runge')]"
+0,1,"('J._Robert_Oppenheimer', 'Carl_Runge')",hasAcademicGrandAdvisor,"[0.0,1.0]","[1.0,1.0]",R3_hasAcademicGrandAdvisor,True,Rule,,"[('J._Robert_Oppenheimer', 'Max_Born')]","[('Max_Born', 'Carl_Runge')]"
+0,1,"('Herbert_S._Green', 'Carl_Runge')",hasAcademicGrandAdvisor,"[0.0,1.0]","[1.0,1.0]",R3_hasAcademicGrandAdvisor,True,Rule,,"[('Herbert_S._Green', 'Max_Born')]","[('Max_Born', 'Carl_Runge')]"
+0,1,"('Mary_Lynn_Rajskub', 'Paul_Thomas_Anderson')",actedUnderDirector,"[0.0,1.0]","[1.0,1.0]",R4_actedUnderDirector,True,Rule,,"[('Mary_Lynn_Rajskub', 'Punch-Drunk_Love')]","[('Paul_Thomas_Anderson', 'Punch-Drunk_Love')]"
+0,1,"('Philip_Seymour_Hoffman', 'Paul_Thomas_Anderson')",actedUnderDirector,"[0.0,1.0]","[1.0,1.0]",R4_actedUnderDirector,True,Rule,,"[('Philip_Seymour_Hoffman', 'Punch-Drunk_Love')]","[('Paul_Thomas_Anderson', 'Punch-Drunk_Love')]"
+0,1,"('Rosie_Perez', 'Lawrence_Kasdan')",actedUnderDirector,"[0.0,1.0]","[1.0,1.0]",R4_actedUnderDirector,True,Rule,,"[('Rosie_Perez', 'I_Love_You_to_Death')]","[('Lawrence_Kasdan', 'I_Love_You_to_Death')]"
+0,1,"('Brian_Keith', 'Sydney_Pollack')",actedUnderDirector,"[0.0,1.0]","[1.0,1.0]",R4_actedUnderDirector,True,Rule,,"[('Brian_Keith', 'The_Yakuza')]","[('Sydney_Pollack', 'The_Yakuza')]"
+0,1,"('Edward,_King_of_Portugal', 'John_II_of_Portugal')",hasGrandchild,"[0.0,1.0]","[1.0,1.0]",R5_hasGrandchild,True,Rule,,"[('Edward,_King_of_Portugal', 'Afonso_V_of_Portugal')]","[('Afonso_V_of_Portugal', 'John_II_of_Portugal')]"
+0,1,"('Eleanor_of_Aragon,_Queen_of_Portugal', 'John_II_of_Portugal')",hasGrandchild,"[0.0,1.0]","[1.0,1.0]",R5_hasGrandchild,True,Rule,,"[('Eleanor_of_Aragon,_Queen_of_Portugal', 'Afonso_V_of_Portugal')]","[('Afonso_V_of_Portugal', 'John_II_of_Portugal')]"

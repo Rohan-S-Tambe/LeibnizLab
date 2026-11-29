@@ -15,9 +15,9 @@ pr.settings.static_graph_facts = False
 pr.settings.store_interpretation_changes = True
 pr.settings.save_graph_attributes_to_trace = True
 
-# Load the YAGO knowledge graph
-print("\nLoading knowledge graph...")
-pr.load_graphml("data/yago.graphml")
+# Load the targeted knowledge graph
+print("\nLoading targeted knowledge graph...")
+pr.load_graphml("data/inference_graph.graphml")
 
 # Load the five logical rules
 print("Loading logical rules...")
